@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data, models and vector stores (too large for git)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.gguf
+chroma_db/
+.chroma/
+faiss_index/
+*.faiss
+
+# Node (for any JS/TS assignments)
+node_modules/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
