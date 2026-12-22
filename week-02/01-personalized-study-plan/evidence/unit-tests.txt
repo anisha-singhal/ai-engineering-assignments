@@ -1,0 +1,22 @@
+
+> test
+> node --test
+
+LangChain Gemini model initialized
+✔ validate IDs and prompts before lookup (0.485292ms)
+✔ limit history by complete turns and character count (0.328333ms)
+✔ empty model responses leave no partial turn (0.139167ms)
+✔ HTTP authentication, account boundaries, chat persistence, isolation, plan context, failure and deletion (2763.369ms)
+✔ inclusive UTC calendar days (0.342916ms)
+LangChain Gemini model initialized
+Plan generation failed: AI returned an empty study plan
+Plan generation failed: provider down
+✔ preview / confirm HTTP flow (811.033458ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2808.752625
