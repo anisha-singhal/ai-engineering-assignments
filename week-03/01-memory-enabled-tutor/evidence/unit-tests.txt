@@ -1,0 +1,32 @@
+
+> test
+> node --test
+
+[model input] conversation=c (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      q1
+   assistant a1
+   user      q2
+[model input] conversation=c (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      q1
+   assistant a1
+   user      q2
+[model input] conversation=c (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      q1
+   assistant a1
+   user      q2
+✔ Map memory isolates conversations and clears one ID only (0.439667ms)
+✔ array memory leaks history across IDs (why it is unsafe) (0.0515ms)
+✔ messages are system, history in order, current prompt once (0.075ms)
+✔ failed or empty model call leaves history unchanged (0.473125ms)
+✔ ID and prompt validation (0.109833ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.121334

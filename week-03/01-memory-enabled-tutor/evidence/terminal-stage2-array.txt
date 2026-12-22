@@ -1,0 +1,16 @@
+Tutor API on port 8010 (MEMORY_MODE=array)
+[model input] conversation=chat-A (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+[model input] conversation=chat-B (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you are ready, let me k
+   user      My preferred language is Python.
+[model input] conversation=chat-B (6 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you are ready, let me k
+   user      My preferred language is Python.
+   assistant Noted! Python is a wonderful and beginner-friendly language to learn. Since you switched t
+   user      Which languages have I told you about?

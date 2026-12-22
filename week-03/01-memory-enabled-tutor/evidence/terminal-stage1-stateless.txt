@@ -1,0 +1,7 @@
+Tutor API on port 8010 (MEMORY_MODE=stateless)
+[model input] conversation=chat-1 (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+[model input] conversation=chat-1 (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Which language do I prefer?

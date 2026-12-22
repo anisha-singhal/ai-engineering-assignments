@@ -1,0 +1,53 @@
+Tutor API on port 8010 (MEMORY_MODE=map)
+[model input] conversation=chat-a (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+[model input] conversation=chat-b (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is Python.
+[model input] conversation=chat-a (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you're ready, let me kn
+   user      Which language do I prefer?
+[model input] conversation=chat-b (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is Python.
+   assistant Got it! Python is a fantastic language to start with because it reads a lot like plain Eng
+   user      Which language do I prefer?
+[model input] conversation=chat-a (6 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you're ready, let me kn
+   user      Which language do I prefer?
+   assistant You prefer JavaScript!
+   user      I am a beginner learning closures. Explain with a small example.
+[model input] conversation=chat-a (8 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you're ready, let me kn
+   user      Which language do I prefer?
+   assistant You prefer JavaScript!
+   user      I am a beginner learning closures. Explain with a small example.
+   assistant A **closure** is a function that "remembers" the variables around it, even after the outer
+   user      Simplify the previous example even more.
+[model input] conversation=chat-a (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Which language do I prefer?
+[model input] conversation=chat-b (6 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is Python.
+   assistant Got it! Python is a fantastic language to start with because it reads a lot like plain Eng
+   user      Which language do I prefer?
+   assistant You prefer Python!
+   user      Which language do I prefer?
+--- server restarted ---
+Tutor API on port 8010 (MEMORY_MODE=map)
+[model input] conversation=chat-b (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Which language do I prefer?
+Tutor API on port 8010 (MEMORY_MODE=map)
+[model input] conversation=chat-b (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Which language do I prefer?
+Tutor model call failed: models/nonexistent-model-for-failure-test is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
