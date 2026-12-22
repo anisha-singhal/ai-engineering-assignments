@@ -1,0 +1,16 @@
+
+> test
+> node --test
+
+✔ lookup by normalized name and unknown product (0.363125ms)
+✔ maxPrice is inclusive and stock is reported (0.296875ms)
+✔ RAM filter compares numbers and skips products without RAM (0.066459ms)
+✔ bundle total and budget check (0.083584ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42.237708

@@ -1,0 +1,21 @@
+# Server terminal log for evidence/requests.md (TAVILY_API_KEY set to an invalid placeholder).
+# @langchain/tavily also printed the raw HTTP 401 Response object; that dump is removed below for readability.
+Shopping advisor agent on port 3006
+POST /shopping/chat "Price of MacBook Air?"
+  [tool executed] search_product {"productName":"MacBook Air"} -> {"found":true,"product":{"id":3,"name":"MacBook Air","category":"laptop","price":90000,"stock":3,"ram":"16GB","inStock":true}}
+POST /shopping/chat "Which laptops cost less than or equal to INR 60,000?"
+  [tool executed] filter_products {"category":"laptop","maxPrice":60000} -> {"count":3,"products":[{"id":1,"name":"Lenovo IdeaPad","category":"laptop","price":45000,"stock":8,"ram":"8GB","inStock":true},{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB","inStock":true},{"id":4,"name":"Dell Inspiron","category":"laptop","price":60000,"sto
+POST /shopping/chat "Is Dell Inspiron available?"
+  [tool executed] search_product {"productName":"Dell Inspiron"} -> {"found":true,"product":{"id":4,"name":"Dell Inspiron","category":"laptop","price":60000,"stock":0,"ram":"16GB","inStock":false}}
+POST /shopping/chat "Recommend an available 16GB laptop within INR 60,000."
+  [tool executed] filter_products {"category":"laptop","maxPrice":60000,"minRamGB":16} -> {"count":2,"products":[{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB","inStock":true},{"id":4,"name":"Dell Inspiron","category":"laptop","price":60000,"stock":0,"ram":"16GB","inStock":false}]}
+POST /shopping/chat "Compare ASUS Vivobook with online prices."
+  [tool executed] search_product {"productName":"ASUS Vivobook"} -> {"found":true,"product":{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB","inStock":true}}
+  [tool executed] tavily_search -> {"error":"Error 401: Unauthorized: missing or invalid API key."}
+POST /shopping/chat "I need a laptop and accessories within INR 60,000 total. What should I buy?"
+  [tool executed] filter_products {"category":"laptop","maxPrice":60000} -> {"count":3,"products":[{"id":1,"name":"Lenovo IdeaPad","category":"laptop","price":45000,"stock":8,"ram":"8GB","inStock":true},{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB","inStock":true},{"id":4,"name":"Dell Inspiron","category":"laptop","price":60000,"sto
+  [tool executed] filter_products {"category":"accessories","maxPrice":60000} -> {"count":2,"products":[{"id":5,"name":"Logitech Mouse","category":"accessories","price":1500,"stock":20,"inStock":true},{"id":6,"name":"Mechanical Keyboard","category":"accessories","price":3500,"stock":12,"inStock":true}]}
+  [tool executed] calculate_bundle_price {"items":[{"productName":"Lenovo IdeaPad","quantity":1},{"productName":"Mechanical Keyboard","quantity":1}],"budget":60000} -> {"ok":true,"lines":[{"name":"Lenovo IdeaPad","unitPrice":45000,"quantity":1,"subtotal":45000,"inStock":true},{"name":"Mechanical Keyboard","unitPrice":3500,"quantity":1,"subtotal":3500,"inStock":true}],"total":48500,"budget":60000,"withinBudget":true,"difference":11500}
+  [tool executed] calculate_bundle_price {"items":[{"productName":"Lenovo IdeaPad","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"budget":60000} -> {"ok":true,"lines":[{"name":"Lenovo IdeaPad","unitPrice":45000,"quantity":1,"subtotal":45000,"inStock":true},{"name":"Logitech Mouse","unitPrice":1500,"quantity":1,"subtotal":1500,"inStock":true}],"total":46500,"budget":60000,"withinBudget":true,"difference":13500}
+  [tool executed] calculate_bundle_price {"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"budget":60000} -> {"ok":true,"lines":[{"name":"ASUS Vivobook","unitPrice":55000,"quantity":1,"subtotal":55000,"inStock":true},{"name":"Logitech Mouse","unitPrice":1500,"quantity":1,"subtotal":1500,"inStock":true}],"total":56500,"budget":60000,"withinBudget":true,"difference":3500}
+POST /shopping/chat "What is an operating system?"
