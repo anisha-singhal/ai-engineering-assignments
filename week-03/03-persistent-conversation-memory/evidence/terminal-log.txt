@@ -1,0 +1,38 @@
+MongoDB connected: persistent-tutor
+Persistent tutor API on port 8011
+[model input] conversation=7c1e2b9a-3f4d-4e8a-9b1c-2d3e4f5a6b7c (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript. I am a beginner learning closures.
+[model input] conversation=7c1e2b9a-3f4d-4e8a-9b1c-2d3e4f5a6b7c (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript. I am a beginner learning closures.
+   assistant Welcome to JavaScript! Closures can feel tricky at first, but we will take it step-by-step
+   user      Show me a tiny closure example.
+--- server stopped ---
+MongoDB connected: persistent-tutor
+Persistent tutor API on port 8011
+[model input] conversation=7c1e2b9a-3f4d-4e8a-9b1c-2d3e4f5a6b7c (6 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript. I am a beginner learning closures.
+   assistant Welcome to JavaScript! Closures can feel tricky at first, but we will take it step-by-step
+   user      Show me a tiny closure example.
+   assistant Here is a very tiny closure example: ```javascript function outer() { let message = "Hi!";
+   user      Which language do I prefer, and what topic am I learning?
+[model input] conversation=0f9e8d7c-6b5a-4c3d-8e2f-1a0b9c8d7e6f (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Which language do I prefer?
+--- server stopped ---
+MongoDB connected: persistent-tutor
+Persistent tutor API on port 8011
+[model input] conversation=0f9e8d7c-6b5a-4c3d-8e2f-1a0b9c8d7e6f (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Which language do I prefer?
+   assistant I don't have any information in our conversation history about which programming language 
+   user      Explain arrays.
+Tutor model call failed: models/nonexistent-model-for-failure-test is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+--- server stopped ---
+MongoDB connected: persistent-tutor
+Persistent tutor API on port 8011
+Database error: connect ECONNREFUSED 127.0.0.1:27017
+Database error: connect ECONNREFUSED 127.0.0.1:27017
+--- server stopped ---

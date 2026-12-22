@@ -1,0 +1,38 @@
+
+> test
+> node --test
+
+✔ messages are system, history in order, current prompt once (0.47575ms)
+[model input] conversation=a (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      first question about closures
+[model input] conversation=a (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      first question about closures
+   assistant answer to first question about closures
+   user      second
+[model input] conversation=a (6 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      first question about closures
+   assistant answer to first question about closures
+   user      second
+   assistant answer to second
+   user      third
+[model input] conversation=b (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      other
+[model input] conversation=b (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      other
+   assistant answer to other
+   user      fail
+Tutor model call failed: provider down
+✔ MongoDB-backed history (489.967584ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 544.954083
