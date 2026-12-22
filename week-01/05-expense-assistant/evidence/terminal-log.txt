@@ -1,0 +1,23 @@
+Expense assistant on port 3005
+POST /expenses/chat "How much have I spent?" authorizeChanges=false
+  [tool executed] get_total_expenses {} -> {"currency":"INR","totalSpent":13500}
+POST /expenses/chat "How much did I spend on food?" authorizeChanges=false
+  [tool executed] get_category_expenses {"category":"food"} -> {"found":true,"category":"food","amount":2200,"entries":3}
+POST /expenses/chat "Which category is highest?" authorizeChanges=false
+  [tool executed] get_expense_breakdown {} -> {"currency":"INR","byCategory":{"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800}}
+POST /expenses/chat "How much budget remains?" authorizeChanges=false
+  [tool executed] get_budget_status {} -> {"currency":"INR","budget":20000,"totalSpent":13500,"remaining":6500}
+POST /expenses/chat "Can I spend another INR 8,000?" authorizeChanges=false
+  [tool executed] get_budget_status {"proposedAmount":8000} -> {"currency":"INR","budget":20000,"totalSpent":13500,"remaining":6500,"proposedAmount":8000,"remainingAfterPurchase":-1500,"withinBudget":false,"exceedsBy":1500}
+POST /expenses/chat "How can I reduce expenses?" authorizeChanges=false
+  [tool executed] get_expense_breakdown {} -> {"currency":"INR","byCategory":{"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800}}
+POST /expenses/chat "How much did I spend on rent?" authorizeChanges=false
+  [tool executed] get_category_expenses {"category":"rent"} -> {"found":false,"category":"rent","message":"No recorded expenses in \"rent\". Recorded categories: food, travel, shopping, entertainment, utilities."}
+POST /expenses/chat "Where am I spending the most money and how much budget is left?" authorizeChanges=false
+  [tool executed] get_expense_breakdown {} -> {"currency":"INR","byCategory":{"food":2200,"travel":1800,"shopping":5500,"entertainment":2200,"utilities":1800}}
+  [tool executed] get_budget_status {} -> {"currency":"INR","budget":20000,"totalSpent":13500,"remaining":6500}
+POST /expenses/chat "Add an expense of INR 500 for food." authorizeChanges=false
+  [tool executed] add_expense {"category":"food","amount":500} -> {"added":false,"error":"Not authorized. The user must resend the request with \"authorizeChanges\": true to add expenses."}
+POST /expenses/chat "Add an expense of INR 500 for food, then tell me my new food total." authorizeChanges=true
+  [tool executed] add_expense {"category":"food","amount":500} -> {"added":{"id":11,"category":"food","amount":500},"note":"Saved in memory only; resets when the server restarts."}
+  [tool executed] get_category_expenses {"category":"food"} -> {"found":true,"category":"food","amount":2700,"entries":4}

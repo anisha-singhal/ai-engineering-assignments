@@ -1,0 +1,17 @@
+
+> test
+> node --test
+
+  [tool executed] add_expense {"category":"food","amount":100} -> {"added":false,"error":"Not authorized. The user must resend the request with \"authorizeChanges\": true to add expenses."}
+✔ matches the reference table (0.827584ms)
+✔ unknown category, empty data and exceeded budget (0.0615ms)
+✔ read-only helpers do not mutate starter data; add works on a copy (0.049375ms)
+✔ tool schemas reject bad amounts; add_expense needs authorization (3.634375ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 166.861

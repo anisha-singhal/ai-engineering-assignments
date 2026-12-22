@@ -43,3 +43,9 @@ npm-debug.log*
 .vite/
 test-results/
 playwright-report/
+
+# Tool/editor files (never committed)
+AGENTS.md
+CLAUDE.md
+.claude/
+.cursor/
