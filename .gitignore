@@ -38,3 +38,8 @@ node_modules/
 .DS_Store
 .vscode/
 .idea/
+dist/
+npm-debug.log*
+.vite/
+test-results/
+playwright-report/
