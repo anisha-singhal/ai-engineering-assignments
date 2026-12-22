@@ -1,0 +1,66 @@
+[
+  {
+    "method": "POST",
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "36b9b737-d92b-4daf-8f52-e414ebee0dae",
+      "prompt": "My preferred language is JavaScript."
+    }
+  },
+  {
+    "status": 200,
+    "response": {
+      "conversationId": "36b9b737-d92b-4daf-8f52-e414ebee0dae",
+      "response": "Got it! JavaScript is a fantastic language to start with. \n\nWhenever you are ready, let me know what you'd like to learn first—like how to print messages, store information in variables, or write your very first function. What are we working on today?"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "36b9b737-d92b-4daf-8f52-e414ebee0dae",
+      "prompt": "Which language do I prefer?"
+    }
+  },
+  {
+    "status": 200,
+    "response": {
+      "conversationId": "36b9b737-d92b-4daf-8f52-e414ebee0dae",
+      "response": "You prefer JavaScript!"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "d81cb065-1ff8-4874-9a15-ae096b6bc59b",
+      "prompt": "What did I say my preferred language was?"
+    }
+  },
+  {
+    "status": 200,
+    "response": {
+      "conversationId": "d81cb065-1ff8-4874-9a15-ae096b6bc59b",
+      "response": "I don't have that in our conversation history yet! You haven't mentioned your preferred language. \n\nWhich programming language are you learning or planning to use?"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "36b9b737-d92b-4daf-8f52-e414ebee0dae",
+      "prompt": "Give me one beginner tip for that language."
+    }
+  },
+  {
+    "status": 200,
+    "response": {
+      "conversationId": "36b9b737-d92b-4daf-8f52-e414ebee0dae",
+      "response": "Here is a great beginner tip for JavaScript: use `console.log()` to check your work! \n\nWhenever you want to see what a piece of code is doing or check the value stored in a variable, you can print it directly to the console.\n\nHere is a quick example:\n\n```javascript\nlet score = 10;\nconsole.log(score); // This will print 10 in your console\n```\n\nIt is your best friend for debugging!"
+    }
+  },
+  {
+    "note": "switch button disabled while request pending",
+    "value": true
+  }
+]

@@ -1,0 +1,6 @@
+# backend started with GEMINI_MODEL=nonexistent-model-for-failure-test
+Tutor API on port 8010 (MEMORY_MODE=map)
+[model input] conversation=73768126-7dc1-48d4-aa20-4ea8e0f400ad (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      Explain arrays.
+Tutor model call failed: models/nonexistent-model-for-failure-test is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.

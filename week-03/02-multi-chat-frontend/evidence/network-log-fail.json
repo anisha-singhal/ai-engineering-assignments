@@ -1,0 +1,16 @@
+[
+  {
+    "method": "POST",
+    "url": "/api/tutor/chat",
+    "body": {
+      "conversationId": "73768126-7dc1-48d4-aa20-4ea8e0f400ad",
+      "prompt": "Explain arrays."
+    }
+  },
+  {
+    "status": 502,
+    "response": {
+      "error": "AI service failed. Your message was not saved; please retry."
+    }
+  }
+]

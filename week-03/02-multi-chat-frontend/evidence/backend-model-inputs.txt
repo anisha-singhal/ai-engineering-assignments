@@ -1,0 +1,19 @@
+Tutor API on port 8010 (MEMORY_MODE=map)
+[model input] conversation=36b9b737-d92b-4daf-8f52-e414ebee0dae (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+[model input] conversation=36b9b737-d92b-4daf-8f52-e414ebee0dae (4 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you are ready, let me k
+   user      Which language do I prefer?
+[model input] conversation=d81cb065-1ff8-4874-9a15-ae096b6bc59b (2 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      What did I say my preferred language was?
+[model input] conversation=36b9b737-d92b-4daf-8f52-e414ebee0dae (6 messages)
+   system    You are a patient coding tutor for beginners. - Explain concepts simply, with short code e
+   user      My preferred language is JavaScript.
+   assistant Got it! JavaScript is a fantastic language to start with. Whenever you are ready, let me k
+   user      Which language do I prefer?
+   assistant You prefer JavaScript!
+   user      Give me one beginner tip for that language.
