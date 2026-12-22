@@ -1,0 +1,17 @@
+
+> test
+> node --test
+
+AI call failed: provider down
+AI call failed: provider down
+AI call failed: Empty model response
+AI call failed: Empty model response
+✔ profiles, practice and reviews (419.802292ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 462.786541
