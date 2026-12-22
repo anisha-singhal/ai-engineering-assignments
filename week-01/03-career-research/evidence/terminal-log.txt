@@ -1,0 +1,7 @@
+# Server terminal log for evidence/requests.md (TAVILY_API_KEY set to an invalid placeholder).
+# @langchain/tavily also printed the raw HTTP 401 Response object; that dump is removed below for readability.
+Career research agent on port 3003
+POST /career/analyze role="Backend Developer" location="India"
+  [model -> tool call] tavily_search {"query":"Backend Developer fresher jobs India requirements Node.js Express MongoDB"}
+  [tool result] tavily_search: FAILED or empty (Error 401: Unauthorized: missing or invalid API key.)
+  -> no successful search, refusing to return ungrounded market claims
