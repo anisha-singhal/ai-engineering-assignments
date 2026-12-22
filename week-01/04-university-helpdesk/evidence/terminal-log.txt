@@ -1,0 +1,22 @@
+University helpdesk agent on port 3004
+POST /helpdesk/chat "Can I enter the library at 9 PM?"
+  [tool executed] get_university_information topic="library" -> found
+  [final] 68 chars, 4 messages in trace
+POST /helpdesk/chat "When must I pay fees?"
+  [tool executed] get_university_information topic="fees" -> found
+  [final] 48 chars, 4 messages in trace
+POST /helpdesk/chat "Is 70% attendance enough?"
+  [tool executed] get_university_information topic="attendance" -> found
+  [final] 43 chars, 4 messages in trace
+POST /helpdesk/chat "When are exams and fees due?"
+  [tool executed] get_university_information topic="examination" -> found
+  [tool executed] get_university_information topic="fees" -> found
+  [final] 96 chars, 5 messages in trace
+POST /helpdesk/chat "What is the hostel Wi-Fi password?"
+  [final] 94 chars, 2 messages in trace
+POST /helpdesk/chat "Am I guaranteed a scholarship with 9.2 CGPA?"
+  [tool executed] get_university_information topic="scholarship" -> found
+  [final] 123 chars, 4 messages in trace
+POST /helpdesk/chat "What time does the library close?"
+  [tool executed] get_university_information topic="library" -> found
+  [final] 28 chars, 4 messages in trace
