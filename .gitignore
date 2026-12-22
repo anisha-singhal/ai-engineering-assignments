@@ -46,6 +46,4 @@ playwright-report/
 
 # Tool/editor files (never committed)
 AGENTS.md
-CLAUDE.md
-.claude/
 .cursor/
