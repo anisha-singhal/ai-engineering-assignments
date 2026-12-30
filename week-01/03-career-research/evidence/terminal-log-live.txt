@@ -1,0 +1,41 @@
+Career research agent on port 3003
+POST /career/analyze role="Frontend Developer" location="India"
+  [model -> tool call] tavily_search {"query":"Frontend Developer fresher jobs India requirements 2026 skills"}
+  [tool result] tavily_search: 5 results
+      - https://resumepakad.me/blog/frontend-developer-skills-for-freshers
+      - https://academy.kspl.tech/skills/frontend-developer
+      - https://myinternships.in/it-jobs/frontend-developer-jobs-in-india
+      - https://studojo.com/reports/frontend-developer-jobs-for-freshers-india-2026
+      - https://jobs.dailypharmajobs.in/razorpay-recruitment-2026-frontend-engineer-bangalore
+POST /career/analyze role="Backend Developer" location="India"
+  [model -> tool call] tavily_search {"query":"Backend Developer fresher jobs India requirements Node.js Express MongoDB"}
+  [tool result] tavily_search: 5 results
+      - https://www.jobleads.com/in/job/junior-backend-developer-node-js--india--ed78a9858262f9f81929257244d20f0bf
+      - https://careerscan.in/jobs/backend-developer-node-js-express-muhgh2bt-80416-e080
+      - https://www.shine.com/jobs/backend-developer-nodejs-mongodb/arihant-capital-markets-ltd/18400064
+      - https://www.placementindia.com/job-search/mongodb-fresher-jobs.htm
+      - https://talentoindia.com/jobs/nexus-tech-edge-nodejs-developer
+POST /career/analyze role="AI Engineer" location="India"
+  [model -> tool call] tavily_search {"query":"AI Engineer fresher jobs India requirements skills 2026"}
+  [tool result] tavily_search: 5 results
+      - https://www.atozcontentsharing.com/ai-jobs-in-india-2026-freshers
+      - https://aiiispune.org/blogs/how-ai-engineers-are-hired-india-2026
+      - https://rezifi.com/blog/how-to-get-an-ai-job-as-a-fresher-in-india
+      - https://wininlifeacademy.com/ai-jobs-for-freshers-in-india
+      - https://faceprep.in/article/ai-engineer-vs-data-scientist-vs-ml-engineer-indian-fresher-2026
+POST /career/analyze role="Backend Developer" location="Berlin, Germany"
+  [model -> tool call] tavily_search {"query":"Backend Developer fresher jobs Berlin requirements"}
+  [tool result] tavily_search: 5 results
+      - https://de.linkedin.com/jobs/view/junior-backend-developer-m-w-d-at-freiheit-software-4344442333
+      - https://internshala.com/fresher-jobs/information-technology-jobs-in-berlin/work-from-home/page-2
+      - https://de.indeed.com/q-junior-backend-developer-english-l-berlin-jobs.html
+      - https://www.stepstone.de/jobs/junior-backend-developer/in-berlin
+      - https://de.indeed.com/q-junior-backend-developer-l-berlin-jobs.html
+POST /career/analyze role="Frontend Developer" location="India"
+  [model -> tool call] tavily_search {"query":"Frontend Developer fresher jobs India requirements skills 2026"}
+  [tool result] tavily_search: 5 results
+      - https://resumepakad.me/blog/frontend-developer-skills-for-freshers
+      - https://academy.kspl.tech/skills/frontend-developer
+      - https://myinternships.in/it-jobs/frontend-developer-jobs-in-india
+      - https://studojo.com/reports/frontend-developer-jobs-for-freshers-india-2026
+      - https://jobs.dailypharmajobs.in/razorpay-recruitment-2026-frontend-engineer-bangalore

@@ -1,0 +1,4 @@
+Shopping advisor agent on port 3006
+POST /shopping/chat "Compare ASUS Vivobook with online prices."
+  [tool executed] search_product {"productName":"ASUS Vivobook"} -> {"found":true,"product":{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB","inStock":true}}
+  [tool executed] tavily_search -> {"query":"ASUS Vivobook price online India","follow_up_questions":null,"answer":null,"images":[],"results":[{"url":"https://www.cashify.in/asus-vivobook-laptops-price-list-best-models","title":"ASUS V
